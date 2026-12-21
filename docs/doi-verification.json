@@ -1,0 +1,66 @@
+{
+  "checkedUtc": "2026-12-21T11:22:39.439710+00:00",
+  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "records": [
+    {
+      "catalogId": "CL160",
+      "catalogRowAtCheck": 265,
+      "doi": "10.1007/978-3-031-58723-8_1",
+      "crossrefDoi": "10.1007/978-3-031-58723-8_1",
+      "title": "Anamorphic Encryption, Revisited",
+      "authors": [
+        "Fabio Banfi",
+        "Konstantin Gegier",
+        "Martin Hirt",
+        "Ueli Maurer",
+        "Guilherme Rito"
+      ],
+      "year": 2024,
+      "publisher": "Springer Nature Switzerland",
+      "venue": "Advances in Cryptology – EUROCRYPT 2024",
+      "crossrefPages": "3-32",
+      "officialSource": "https://link.springer.com/chapter/10.1007/978-3-031-58723-8_1",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-031-58723-8_1",
+      "editionNote": "The DOI identifies the EUROCRYPT 2024 proceedings chapter. The existing implementation cites an author-hosted full version; its internal construction/figure numbering is preserved, not newly certified here."
+    },
+    {
+      "catalogId": "CL159",
+      "catalogRowAtCheck": 264,
+      "doi": "10.1007/978-3-031-07085-3_2",
+      "crossrefDoi": "10.1007/978-3-031-07085-3_2",
+      "title": "Anamorphic Encryption: Private Communication Against a Dictator",
+      "authors": [
+        "Giuseppe Persiano",
+        "Duong Hieu Phan",
+        "Moti Yung"
+      ],
+      "year": 2022,
+      "publisher": "Springer International Publishing",
+      "venue": "Advances in Cryptology – EUROCRYPT 2022",
+      "crossrefPages": "34-63",
+      "officialSource": "https://link.springer.com/chapter/10.1007/978-3-031-07085-3_2",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-031-07085-3_2",
+      "editionNote": "Published edition and author/title/venue/pages/year metadata verified; no scientific claim review is credited."
+    },
+    {
+      "catalogId": "CL18998",
+      "catalogRowAtCheck": 44031,
+      "doi": "10.17487/RFC9496",
+      "crossrefDoi": "10.17487/rfc9496",
+      "title": "The ristretto255 and decaf448 Groups",
+      "authors": [
+        "H. de Valence",
+        "J. Grigg",
+        "M. Hamburg",
+        "I. Lovecruft",
+        "G. Tankersley",
+        "F. Valsorda"
+      ],
+      "year": 2023,
+      "publisher": "RFC Editor",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc9496",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC9496"
+    }
+  ]
+}

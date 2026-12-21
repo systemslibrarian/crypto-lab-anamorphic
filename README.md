@@ -143,3 +143,15 @@ The covert lookup is deliberately bounded to eight precomputed entries. No runti
 *One of the browser demos in the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
 
 *"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
+
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **Revisited anamorphic construction.** Fabio Banfi, Konstantin Gegier, Martin Hirt, Ueli Maurer, Guilherme Rito. Anamorphic Encryption, Revisited. Advances in Cryptology – EUROCRYPT 2024, 2024, pp. 3-32. [doi:10.1007/978-3-031-58723-8_1](https://doi.org/10.1007/978-3-031-58723-8_1). The 2024 proceedings edition of the construction reference; the implementation’s existing full-version source map remains available in the repository.
+- **Original anamorphic-encryption model.** Giuseppe Persiano, Duong Hieu Phan, Moti Yung. Anamorphic Encryption: Private Communication Against a Dictator. Advances in Cryptology – EUROCRYPT 2022, 2022, pp. 34-63. [doi:10.1007/978-3-031-07085-3_2](https://doi.org/10.1007/978-3-031-07085-3_2). The 2022 construction paper already listed in the lab’s primary sources.
+- **Ristretto255 group and encoding.** H. de Valence, J. Grigg, M. Hamburg, I. Lovecruft, G. Tankersley, F. Valsorda. The ristretto255 and decaf448 Groups. RFC 9496, RFC Editor, 2023. [doi:10.17487/RFC9496](https://doi.org/10.17487/RFC9496). Specification for the concrete prime-order group used by the implementation.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
