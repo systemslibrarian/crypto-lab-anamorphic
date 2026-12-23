@@ -37,7 +37,7 @@
     "doi": "10.1007/978-3-031-68379-4_11",
     "catalogId": "CL9129",
     "checkedUtc": "2026-12-23",
-    "note": "Studies the limits of building anamorphic encryption from a public-key scheme used only as a black box; the construction here instead depends on a property of ElGamal itself, the randomness recovery of Lemma 5.1."
+    "note": "Studies the limits of building anamorphic encryption from a public-key scheme used only as a black box; the construction here instead relies on a property of ElGamal itself, the selective randomness recoverability that exhibit 02 credits to Lemma 5.1 of Banfi et al."
   },
   {
     "label": "Anamorphic-resistant encryption",
