@@ -58,7 +58,17 @@ app.innerHTML = `
       </aside>
     </header>
 
-    <section class="lesson" aria-labelledby="experiment-title">
+    <nav class="exhibit-strip" aria-label="Exhibits">
+      <ol role="list">
+        <li><a class="exhibit-strip-item" href="#exhibit-1"><span class="exhibit-strip-num" aria-hidden="true">01</span> Run the coercion experiment</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-2"><span class="exhibit-strip-num" aria-hidden="true">02</span> The exact Construction 6 mechanics</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-3"><span class="exhibit-strip-num" aria-hidden="true">03</span> Where this page departs from the paper, and how far</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-4"><span class="exhibit-strip-num" aria-hidden="true">04</span> Three superficially similar channels are not the same claim</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-5"><span class="exhibit-strip-num" aria-hidden="true">05</span> What this run does not prove</a></li>
+      </ol>
+    </nav>
+
+    <section id="exhibit-1" class="lesson" aria-labelledby="experiment-title">
       <div class="section-heading">
         <p class="step">01 · execute</p>
         <h2 id="experiment-title">Run the coercion experiment</h2>
@@ -84,7 +94,7 @@ app.innerHTML = `
       </div>
     </section>
 
-    <section class="lesson" aria-labelledby="mechanics-title">
+    <section id="exhibit-2" class="lesson" aria-labelledby="mechanics-title">
       <div class="section-heading">
         <p class="step">02 · inspect</p>
         <h2 id="mechanics-title">The exact Construction 6 mechanics</h2>
@@ -112,7 +122,7 @@ app.innerHTML = `
         Here <code>q</code> is the group order; <code>ℓ = 8</code> is only the covert-table size.</p>
     </section>
 
-    <section class="lesson" aria-labelledby="adapt-title">
+    <section id="exhibit-3" class="lesson" aria-labelledby="adapt-title">
       <div class="section-heading">
         <p class="step">03 · declare the adaptations</p>
         <h2 id="adapt-title">Where this page departs from the paper, and how far</h2>
@@ -144,7 +154,7 @@ app.innerHTML = `
       </dl>
     </section>
 
-    <section class="lesson" aria-labelledby="compare-title">
+    <section id="exhibit-4" class="lesson" aria-labelledby="compare-title">
       <div class="section-heading">
         <p class="step">04 · distinguish</p>
         <h2 id="compare-title">Three superficially similar channels are not the same claim</h2>
@@ -166,7 +176,7 @@ app.innerHTML = `
         always going to sample.</p>
     </section>
 
-    <section class="lesson limits" aria-labelledby="limits-title">
+    <section id="exhibit-5" class="lesson limits" aria-labelledby="limits-title">
       <div class="section-heading">
         <p class="step">05 · retain the boundary</p>
         <h2 id="limits-title">What this run does not prove</h2>
@@ -210,11 +220,6 @@ app.innerHTML = `
         <strong>Group encoding:</strong> <a href="https://www.rfc-editor.org/rfc/rfc9496">RFC 9496</a>.</p>
     </section>
   </main>
-
-  <footer class="scripture-footer">
-    <p>All keys and experiment values are synthetic and processed locally in this page.</p>
-    <p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p>
-  </footer>
 `;
 
 function resultMarkup(result: ScenarioResult): string {
@@ -336,6 +341,31 @@ runButton.addEventListener('click', () => {
     runButton.disabled = false;
   }
 });
+
+// Exhibit strip: underline the exhibit being read.
+const stripLinks = [...document.querySelectorAll<HTMLAnchorElement>('.exhibit-strip-item')];
+const stripTargets = stripLinks.map((link) => document.getElementById(link.hash.slice(1)));
+let stripFrame = 0;
+function markCurrentExhibit(): void {
+  stripFrame = 0;
+  // An exhibit is current once its top has passed just under the sticky top bar.
+  const line = (document.querySelector('.cl-topbar')?.getBoundingClientRect().bottom ?? 0) + 32;
+  let current = -1;
+  stripTargets.forEach((target, index) => {
+    if (target && target.getBoundingClientRect().top <= line) current = index;
+  });
+  // Past the end of the last exhibit (Further reading and below), no cell is current.
+  if (current === stripTargets.length - 1 && (stripTargets[current]?.getBoundingClientRect().bottom ?? 0) < line) current = -1;
+  stripLinks.forEach((link, index) => {
+    if (index === current) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+  });
+}
+window.addEventListener('scroll', () => {
+  if (!stripFrame) stripFrame = requestAnimationFrame(markCurrentExhibit);
+}, { passive: true });
+window.addEventListener('resize', markCurrentExhibit);
+markCurrentExhibit();
 
 // Assert the learner-facing size claim against the core constant at startup.
 document.documentElement.dataset.ciphertextBytes = String(CIPHERTEXT_BYTES);
