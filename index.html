@@ -131,15 +131,33 @@
 
 <section id="further-reading" aria-labelledby="further-reading-title">
     <h2 id="further-reading-title">Further reading</h2>
-    <p>Published construction references and the concrete group specification already named by this lab.</p>
+    <p>The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.</p>
     <ul role="list">
-      <li role="listitem"><strong>Revisited anamorphic construction.</strong> Fabio Banfi, Konstantin Gegier, Martin Hirt, Ueli Maurer, Guilherme Rito. Anamorphic Encryption, Revisited. Advances in Cryptology – EUROCRYPT 2024, 2024, pp. 3-32. <a href="https://doi.org/10.1007/978-3-031-58723-8_1" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-031-58723-8_1</a>. The 2024 proceedings edition of the construction reference; the implementation’s existing full-version source map remains available in the repository.</li>
-      <li role="listitem"><strong>Original anamorphic-encryption model.</strong> Giuseppe Persiano, Duong Hieu Phan, Moti Yung. Anamorphic Encryption: Private Communication Against a Dictator. Advances in Cryptology – EUROCRYPT 2022, 2022, pp. 34-63. <a href="https://doi.org/10.1007/978-3-031-07085-3_2" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-031-07085-3_2</a>. The 2022 construction paper already listed in the lab’s primary sources.</li>
-      <li role="listitem"><strong>Ristretto255 group and encoding.</strong> H. de Valence, J. Grigg, M. Hamburg, I. Lovecruft, G. Tankersley, F. Valsorda. The ristretto255 and decaf448 Groups. RFC 9496, RFC Editor, 2023. <a href="https://doi.org/10.17487/RFC9496" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC9496</a>. Specification for the concrete prime-order group used by the implementation.</li>
+      <li><strong>Revisited anamorphic construction.</strong> Fabio Banfi, Konstantin Gegier, Martin Hirt, Ueli Maurer, Guilherme Rito. Anamorphic Encryption, Revisited. Advances in Cryptology – EUROCRYPT 2024, 2024, pp. 3-32. <a href="https://doi.org/10.1007/978-3-031-58723-8_1" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-031-58723-8_1</a>. The 2024 proceedings edition of the construction reference; the implementation’s existing full-version source map remains available in the repository.</li>
+      <li><strong>Original anamorphic-encryption model.</strong> Giuseppe Persiano, Duong Hieu Phan, Moti Yung. Anamorphic Encryption: Private Communication Against a Dictator. Advances in Cryptology – EUROCRYPT 2022, 2022, pp. 34-63. <a href="https://doi.org/10.1007/978-3-031-07085-3_2" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-031-07085-3_2</a>. The 2022 construction paper already listed in the lab’s primary sources.</li>
+      <li><strong>Original ElGamal encryption.</strong> Taher ElGamal. A Public Key Cryptosystem and a Signature Scheme Based on Discrete Logarithms. IEEE Transactions on Information Theory 31(4), 1985, pp. 469-472. <a href="https://doi.org/10.1109/tit.1985.1057074" target="_blank" rel="noopener noreferrer">doi:10.1109/tit.1985.1057074</a>. Introduces the discrete-log public-key cryptosystem built from Diffie-Hellman key distribution, which this lab runs over ristretto255 as the ordinary scheme whose secret key the coercer receives.</li>
+      <li><strong>Anamorphic messages in encryption randomness.</strong> Mirosław Kutyłowski, Giuseppe Persiano, Duong Hieu Phan, Moti Yung, Marcin Zawada. The Self-Anti-Censorship Nature of Encryption: On the Prevalence of Anamorphic Cryptography. Proceedings on Privacy Enhancing Technologies 2023(4), 2023, pp. 170-183. <a href="https://doi.org/10.56553/popets-2023-0104" target="_blank" rel="noopener noreferrer">doi:10.56553/popets-2023-0104</a>. Shows that an anamorphic message can be embedded in the randomness an ordinary encryption already uses, with families of constructions for many classical schemes; the covert symbol in this lab rides in ElGamal&#39;s randomness the same way.</li>
+      <li><strong>Limits of black-box anamorphic encryption.</strong> Dario Catalano, Emanuele Giunta, Francesco Migliaro. Limits of Black-Box Anamorphic Encryption. Advances in Cryptology – CRYPTO 2024, 2024, pp. 352-383. <a href="https://doi.org/10.1007/978-3-031-68379-4_11" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-031-68379-4_11</a>. Studies the limits of building anamorphic encryption from a public-key scheme used only as a black box; the construction here instead depends on a property of ElGamal itself, the randomness recovery of Lemma 5.1.</li>
+      <li><strong>Anamorphic-resistant encryption.</strong> Yevgeniy Dodis, Eli Goldin. Anamorphic-Resistant Encryption; Or Why the Encryption Debate is Still Alive. Advances in Cryptology – CRYPTO 2025, 2025, pp. 440-471. <a href="https://doi.org/10.1007/978-3-032-01881-6_14" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-032-01881-6_14</a>. Studies public-key encryption built to resist anamorphic use, the dictator&#39;s possible answer to a covert channel like the one on this page, and why that keeps the encryption debate open.</li>
+      <li><strong>Original subliminal channel.</strong> Gustavus J. Simmons. The Prisoners&#39; Problem and the Subliminal Channel. Advances in Cryptology – CRYPTO &#39;83, 1984, pp. 51-67. <a href="https://doi.org/10.1007/978-1-4684-4730-9_5" target="_blank" rel="noopener noreferrer">doi:10.1007/978-1-4684-4730-9_5</a>. Introduces the subliminal channel through the prisoners&#39; problem, the older idea behind the public signature channel that exhibit 04 sets apart from anamorphic encryption.</li>
+      <li><strong>Ristretto255 group and encoding.</strong> H. de Valence, J. Grigg, M. Hamburg, I. Lovecruft, G. Tankersley, F. Valsorda. The ristretto255 and decaf448 Groups. RFC 9496, RFC Editor, 2023. <a href="https://doi.org/10.17487/RFC9496" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC9496</a>. Specification for the concrete prime-order group used by the implementation.</li>
     </ul>
   </section>
 
 <!-- END GENERATED FURTHER READING -->
+    <!-- BEGIN GENERATED RELATED DEMOS -->
+
+<nav class="related-demos" aria-labelledby="related-demos-title">
+    <h2 id="related-demos-title">Related demos</h2>
+    <ul role="list">
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-subliminal-channels/">Subliminal Channels</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-shadow-vault/">Shadow Vault</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-elgamal-plain/">ElGamal Plain</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-subverted-cipher/">Subverted Cipher</a></li>
+    </ul>
+  </nav>
+
+<!-- END GENERATED RELATED DEMOS -->
 
 <script type="module" src="./src/main.ts"></script>
   </body>

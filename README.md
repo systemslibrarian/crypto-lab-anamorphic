@@ -110,13 +110,6 @@ Use Node.js 22, 24 or 26 and npm 10.9 or newer. The pinned version is in `.nvmrc
 | `npm run test:mutations` | run a clean baseline, 15 named corruptions and byte-for-byte restoration |
 | `npm run check` | run every gate in CI order |
 
-## Related Demos
-
-- [Subliminal Channels](https://systemslibrarian.github.io/crypto-lab-subliminal-channels/) carries a public bit through ECDSA `r` parity. It is not encryption and makes no anamorphic-security claim.
-- [Shadow Vault](https://systemslibrarian.github.io/crypto-lab-shadow-vault/) has two independently encrypted AEAD slots in one container. A format-aware reader learns the configured role of a disclosed passphrase; the extra slot does not provide anamorphic role privacy.
-- [ElGamal Plain](https://systemslibrarian.github.io/crypto-lab-elgamal-plain/) demonstrates the ordinary public-key scheme extended here.
-- The full catalog: <https://crypto-lab.systemslibrarian.dev/>
-
 ## Build & Verify
 
 ```sh
@@ -138,20 +131,38 @@ The app is entirely client-side and retains no learner data. It is MIT licensed.
 
 The covert lookup is deliberately bounded to eight precomputed entries. No runtime, memory, throughput or concrete-security measurement here estimates a production deployment; browser timings would primarily measure this teaching implementation and device, not the construction's security.
 
----
-
-*One of the browser demos in the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
-
-*"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
-
 ## Further reading
 
 <!-- BEGIN GENERATED FURTHER READING -->
 
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
 - **Revisited anamorphic construction.** Fabio Banfi, Konstantin Gegier, Martin Hirt, Ueli Maurer, Guilherme Rito. Anamorphic Encryption, Revisited. Advances in Cryptology – EUROCRYPT 2024, 2024, pp. 3-32. [doi:10.1007/978-3-031-58723-8_1](https://doi.org/10.1007/978-3-031-58723-8_1). The 2024 proceedings edition of the construction reference; the implementation’s existing full-version source map remains available in the repository.
 - **Original anamorphic-encryption model.** Giuseppe Persiano, Duong Hieu Phan, Moti Yung. Anamorphic Encryption: Private Communication Against a Dictator. Advances in Cryptology – EUROCRYPT 2022, 2022, pp. 34-63. [doi:10.1007/978-3-031-07085-3_2](https://doi.org/10.1007/978-3-031-07085-3_2). The 2022 construction paper already listed in the lab’s primary sources.
+- **Original ElGamal encryption.** Taher ElGamal. A Public Key Cryptosystem and a Signature Scheme Based on Discrete Logarithms. IEEE Transactions on Information Theory 31(4), 1985, pp. 469-472. [doi:10.1109/tit.1985.1057074](https://doi.org/10.1109/tit.1985.1057074). Introduces the discrete-log public-key cryptosystem built from Diffie-Hellman key distribution, which this lab runs over ristretto255 as the ordinary scheme whose secret key the coercer receives.
+- **Anamorphic messages in encryption randomness.** Mirosław Kutyłowski, Giuseppe Persiano, Duong Hieu Phan, Moti Yung, Marcin Zawada. The Self-Anti-Censorship Nature of Encryption: On the Prevalence of Anamorphic Cryptography. Proceedings on Privacy Enhancing Technologies 2023(4), 2023, pp. 170-183. [doi:10.56553/popets-2023-0104](https://doi.org/10.56553/popets-2023-0104). Shows that an anamorphic message can be embedded in the randomness an ordinary encryption already uses, with families of constructions for many classical schemes; the covert symbol in this lab rides in ElGamal's randomness the same way.
+- **Limits of black-box anamorphic encryption.** Dario Catalano, Emanuele Giunta, Francesco Migliaro. Limits of Black-Box Anamorphic Encryption. Advances in Cryptology – CRYPTO 2024, 2024, pp. 352-383. [doi:10.1007/978-3-031-68379-4_11](https://doi.org/10.1007/978-3-031-68379-4_11). Studies the limits of building anamorphic encryption from a public-key scheme used only as a black box; the construction here instead depends on a property of ElGamal itself, the randomness recovery of Lemma 5.1.
+- **Anamorphic-resistant encryption.** Yevgeniy Dodis, Eli Goldin. Anamorphic-Resistant Encryption; Or Why the Encryption Debate is Still Alive. Advances in Cryptology – CRYPTO 2025, 2025, pp. 440-471. [doi:10.1007/978-3-032-01881-6_14](https://doi.org/10.1007/978-3-032-01881-6_14). Studies public-key encryption built to resist anamorphic use, the dictator's possible answer to a covert channel like the one on this page, and why that keeps the encryption debate open.
+- **Original subliminal channel.** Gustavus J. Simmons. The Prisoners' Problem and the Subliminal Channel. Advances in Cryptology – CRYPTO '83, 1984, pp. 51-67. [doi:10.1007/978-1-4684-4730-9_5](https://doi.org/10.1007/978-1-4684-4730-9_5). Introduces the subliminal channel through the prisoners' problem, the older idea behind the public signature channel that exhibit 04 sets apart from anamorphic encryption.
 - **Ristretto255 group and encoding.** H. de Valence, J. Grigg, M. Hamburg, I. Lovecruft, G. Tankersley, F. Valsorda. The ristretto255 and decaf448 Groups. RFC 9496, RFC Editor, 2023. [doi:10.17487/RFC9496](https://doi.org/10.17487/RFC9496). Specification for the concrete prime-order group used by the implementation.
 
 <!-- END GENERATED FURTHER READING -->
 
 The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [Subliminal Channels](https://systemslibrarian.github.io/crypto-lab-subliminal-channels/)
+- [Shadow Vault](https://systemslibrarian.github.io/crypto-lab-shadow-vault/)
+- [ElGamal Plain](https://systemslibrarian.github.io/crypto-lab-elgamal-plain/)
+- [Subverted Cipher](https://systemslibrarian.github.io/crypto-lab-subverted-cipher/)
+
+<!-- END GENERATED RELATED DEMOS -->
+
+---
+
+*One of the browser demos in the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
+
+*"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*

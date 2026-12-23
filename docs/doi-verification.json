@@ -61,6 +61,93 @@
       "crossrefPages": null,
       "officialSource": "https://www.rfc-editor.org/info/rfc9496",
       "crossrefSource": "https://api.crossref.org/works/10.17487/RFC9496"
+    },
+    {
+      "catalogId": "CL21369",
+      "doi": "10.1109/tit.1985.1057074",
+      "title": "A Public Key Cryptosystem and a Signature Scheme Based on Discrete Logarithms",
+      "authors": [
+        "Taher ElGamal"
+      ],
+      "year": 1985,
+      "publisher": "Institute of Electrical and Electronics Engineers",
+      "venue": "IEEE Transactions on Information Theory",
+      "pages": "469-472",
+      "citation": "Taher ElGamal. A Public Key Cryptosystem and a Signature Scheme Based on Discrete Logarithms. IEEE Transactions on Information Theory 31(4), 1985, pp. 469-472.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/tit.1985.1057074",
+      "catalogIdentityStatus": "DOI, title, year and first author matched the Master Catalog row. The note was checked against the OpenAlex abstract.",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "catalogId": "EP2023-0434",
+      "doi": "10.56553/popets-2023-0104",
+      "title": "The Self-Anti-Censorship Nature of Encryption: On the Prevalence of Anamorphic Cryptography",
+      "authors": [
+        "Mirosław Kutyłowski",
+        "Giuseppe Persiano",
+        "Duong Hieu Phan",
+        "Moti Yung",
+        "Marcin Zawada"
+      ],
+      "year": 2023,
+      "publisher": "De Gruyter Open",
+      "venue": "Proceedings on Privacy Enhancing Technologies",
+      "pages": "170-183",
+      "citation": "Mirosław Kutyłowski, Giuseppe Persiano, Duong Hieu Phan, Moti Yung, Marcin Zawada. The Self-Anti-Censorship Nature of Encryption: On the Prevalence of Anamorphic Cryptography. Proceedings on Privacy Enhancing Technologies 2023(4), 2023, pp. 170-183.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.56553/popets-2023-0104",
+      "catalogIdentityStatus": "DOI, title, year and first author matched the Master Catalog row. The note was checked against the OpenAlex abstract.",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "catalogId": "CL9129",
+      "doi": "10.1007/978-3-031-68379-4_11",
+      "title": "Limits of Black-Box Anamorphic Encryption",
+      "authors": [
+        "Dario Catalano",
+        "Emanuele Giunta",
+        "Francesco Migliaro"
+      ],
+      "year": 2024,
+      "publisher": "Springer Science+Business Media",
+      "venue": "Advances in Cryptology – CRYPTO 2024",
+      "pages": "352-383",
+      "citation": "Dario Catalano, Emanuele Giunta, Francesco Migliaro. Limits of Black-Box Anamorphic Encryption. Advances in Cryptology – CRYPTO 2024, 2024, pp. 352-383.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-031-68379-4_11",
+      "catalogIdentityStatus": "DOI, title, year and first author matched the Master Catalog row. OpenAlex has no abstract for this paper, so the note claims no more than the title and points to the lab's own text.",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "catalogId": "CL7376",
+      "doi": "10.1007/978-3-032-01881-6_14",
+      "title": "Anamorphic-Resistant Encryption; Or Why the Encryption Debate is Still Alive",
+      "authors": [
+        "Yevgeniy Dodis",
+        "Eli Goldin"
+      ],
+      "year": 2025,
+      "publisher": "Springer Science+Business Media",
+      "venue": "Advances in Cryptology – CRYPTO 2025",
+      "pages": "440-471",
+      "citation": "Yevgeniy Dodis, Eli Goldin. Anamorphic-Resistant Encryption; Or Why the Encryption Debate is Still Alive. Advances in Cryptology – CRYPTO 2025, 2025, pp. 440-471.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-032-01881-6_14",
+      "catalogIdentityStatus": "DOI, title, year and first author matched the Master Catalog row. OpenAlex has no abstract for this paper, so the note claims no more than the title and points to the lab's own text.",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "catalogId": "CL29764",
+      "doi": "10.1007/978-1-4684-4730-9_5",
+      "title": "The Prisoners’ Problem and the Subliminal Channel",
+      "authors": [
+        "Gustavus J. Simmons"
+      ],
+      "year": 1984,
+      "publisher": "Springer Nature",
+      "venue": "Advances in Cryptology – CRYPTO '83",
+      "pages": "51-67",
+      "citation": "Gustavus J. Simmons. The Prisoners' Problem and the Subliminal Channel. Advances in Cryptology – CRYPTO '83, 1984, pp. 51-67.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-1-4684-4730-9_5",
+      "catalogIdentityStatus": "DOI, title, year and first author matched the Master Catalog row. OpenAlex has no abstract for this paper, so the note claims no more than the title and points to the lab's own text.",
+      "checkedUtc": "2026-12-23"
     }
   ]
 }

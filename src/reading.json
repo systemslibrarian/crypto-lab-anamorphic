@@ -16,6 +16,46 @@
     "note": "The 2022 construction paper already listed in the lab’s primary sources."
   },
   {
+    "label": "Original ElGamal encryption",
+    "citation": "Taher ElGamal. A Public Key Cryptosystem and a Signature Scheme Based on Discrete Logarithms. IEEE Transactions on Information Theory 31(4), 1985, pp. 469-472.",
+    "doi": "10.1109/tit.1985.1057074",
+    "catalogId": "CL21369",
+    "checkedUtc": "2026-12-23",
+    "note": "Introduces the discrete-log public-key cryptosystem built from Diffie-Hellman key distribution, which this lab runs over ristretto255 as the ordinary scheme whose secret key the coercer receives."
+  },
+  {
+    "label": "Anamorphic messages in encryption randomness",
+    "citation": "Mirosław Kutyłowski, Giuseppe Persiano, Duong Hieu Phan, Moti Yung, Marcin Zawada. The Self-Anti-Censorship Nature of Encryption: On the Prevalence of Anamorphic Cryptography. Proceedings on Privacy Enhancing Technologies 2023(4), 2023, pp. 170-183.",
+    "doi": "10.56553/popets-2023-0104",
+    "catalogId": "EP2023-0434",
+    "checkedUtc": "2026-12-23",
+    "note": "Shows that an anamorphic message can be embedded in the randomness an ordinary encryption already uses, with families of constructions for many classical schemes; the covert symbol in this lab rides in ElGamal's randomness the same way."
+  },
+  {
+    "label": "Limits of black-box anamorphic encryption",
+    "citation": "Dario Catalano, Emanuele Giunta, Francesco Migliaro. Limits of Black-Box Anamorphic Encryption. Advances in Cryptology – CRYPTO 2024, 2024, pp. 352-383.",
+    "doi": "10.1007/978-3-031-68379-4_11",
+    "catalogId": "CL9129",
+    "checkedUtc": "2026-12-23",
+    "note": "Studies the limits of building anamorphic encryption from a public-key scheme used only as a black box; the construction here instead depends on a property of ElGamal itself, the randomness recovery of Lemma 5.1."
+  },
+  {
+    "label": "Anamorphic-resistant encryption",
+    "citation": "Yevgeniy Dodis, Eli Goldin. Anamorphic-Resistant Encryption; Or Why the Encryption Debate is Still Alive. Advances in Cryptology – CRYPTO 2025, 2025, pp. 440-471.",
+    "doi": "10.1007/978-3-032-01881-6_14",
+    "catalogId": "CL7376",
+    "checkedUtc": "2026-12-23",
+    "note": "Studies public-key encryption built to resist anamorphic use, the dictator's possible answer to a covert channel like the one on this page, and why that keeps the encryption debate open."
+  },
+  {
+    "label": "Original subliminal channel",
+    "citation": "Gustavus J. Simmons. The Prisoners' Problem and the Subliminal Channel. Advances in Cryptology – CRYPTO '83, 1984, pp. 51-67.",
+    "doi": "10.1007/978-1-4684-4730-9_5",
+    "catalogId": "CL29764",
+    "checkedUtc": "2026-12-23",
+    "note": "Introduces the subliminal channel through the prisoners' problem, the older idea behind the public signature channel that exhibit 04 sets apart from anamorphic encryption."
+  },
+  {
     "label": "Ristretto255 group and encoding",
     "citation": "H. de Valence, J. Grigg, M. Hamburg, I. Lovecruft, G. Tankersley, F. Valsorda. The ristretto255 and decaf448 Groups. RFC 9496, RFC Editor, 2023.",
     "doi": "10.17487/RFC9496",
